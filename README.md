@@ -241,11 +241,11 @@ I’m an IoT Project Engineer, Developer, IT professional, Photographer and Film
 ## Latest activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#6](https://github.com/corgan2222/ps5-payload-manager/pull/6) in [corgan2222/ps5-payload-manager](https://github.com/corgan2222/ps5-payload-manager)
-2. 🎉 Merged PR [#5](https://github.com/corgan2222/ps5-payload-manager/pull/5) in [corgan2222/ps5-payload-manager](https://github.com/corgan2222/ps5-payload-manager)
-3. 🎉 Merged PR [#4](https://github.com/corgan2222/ps5-payload-manager/pull/4) in [corgan2222/ps5-payload-manager](https://github.com/corgan2222/ps5-payload-manager)
-4. 🎉 Merged PR [#3](https://github.com/corgan2222/ps5-payload-manager/pull/3) in [corgan2222/ps5-payload-manager](https://github.com/corgan2222/ps5-payload-manager)
-5. 🎉 Merged PR [#2](https://github.com/corgan2222/ps5-payload-manager/pull/2) in [corgan2222/ps5-payload-manager](https://github.com/corgan2222/ps5-payload-manager)
+1. 🎉 Merged PR [#24](https://github.com/corgan2222/ps5-payload-manager/pull/24) in [corgan2222/ps5-payload-manager](https://github.com/corgan2222/ps5-payload-manager)
+2. 💪 Opened PR [#24](https://github.com/corgan2222/ps5-payload-manager/pull/24) in [corgan2222/ps5-payload-manager](https://github.com/corgan2222/ps5-payload-manager)
+3. 🗣 Commented on [#22](https://github.com/corgan2222/ps5-payload-manager/pull/22#issuecomment-7420834266) in [corgan2222/ps5-payload-manager](https://github.com/corgan2222/ps5-payload-manager)
+4. ❌ Closed PR [#22](https://github.com/corgan2222/ps5-payload-manager/pull/22) in [corgan2222/ps5-payload-manager](https://github.com/corgan2222/ps5-payload-manager)
+5. ❌ Closed PR [#17](https://github.com/corgan2222/ps5-payload-manager/pull/17) in [corgan2222/ps5-payload-manager](https://github.com/corgan2222/ps5-payload-manager)
 <!--END_SECTION:activity-->
 
 <!--

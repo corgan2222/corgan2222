@@ -38,7 +38,7 @@ I’m an IoT Project Engineer, Developer, IT professional, Photographer and Film
   <td>PC telemetry for Home Assistant, Prometheus and InfluxDB with FPS. Written in GO</td></tr>
 </table>
 
-### <img src="https://github.com/corgan2222/markitdown_context_menu/blob/main/images/markdown-icon_inverted.png" width="30px"> Windows Tools
+### <img src="https://raw.githubusercontent.com/corgan2222/markitdown_context_menu/main/images/markdown-icon_inverted.png" width="30px"> Windows Tools
 
 <table width="100%">
   <tr>
@@ -47,7 +47,7 @@ I’m an IoT Project Engineer, Developer, IT professional, Photographer and Film
   </tr>
 
   <tr>
-    <td width="50"><img src="https://github.com/corgan2222/markitdown_context_menu/blob/main/images/markdown-icon_inverted.png" width="30px"></td>
+    <td width="50"><img src="https://raw.githubusercontent.com/corgan2222/markitdown_context_menu/main/images/markdown-icon_inverted.png" width="30px"></td>
     <td width="260"><a href="https://github.com/corgan2222/markitdown_context_menu">MarkItDown Context Menu</a></td><td>Windows Explorer context-menu tool for Microsoft markitdown (per-user, no admin). </td>
   </tr>
 </table>
@@ -58,10 +58,18 @@ I’m an IoT Project Engineer, Developer, IT professional, Photographer and Film
 </table>
 
 
-### <img src="https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/misc/images/logo-81x112.png" width="30px"> Proxmox Scripts
+### <img src="https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/.github/assets/logo-81x112.png" width="30px"> Proxmox Scripts
 <table width="100%">
-<tr><td width="50"><img src="https://raw.githubusercontent.com/blakeblackshear/frigate/refs/heads/dev/web/images/branding/favicon-32x32.png" width="32px"></td>
+<tr><td width="50"><img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/frigate-light.png" width="32px"></td>
   <td width="260"><a href="https://gist.github.com/corgan2222/3206369f8741512ec93fdee74f1a6330">Frigate 0.18.0-beta3</a></td><td>Install Frigate 0.18.0-beta3 via community-scripts (ProxmoxVE)</td></tr>
+</table>
+
+### <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/playstation.png" width="30px"> PS5 Homebrew
+<table width="100%">
+<tr><td width="50"><img src="https://raw.githubusercontent.com/corgan2222/PS5-Repository-List/main/assets/payload-manager-ng.png" width="32px"></td>
+  <td width="260"><a href="https://github.com/corgan2222/ps5-payload-manager">Payload Manager NG</a></td><td>Fork of PLK's PS5 Payload Manager: built-in catalog of ~240 payloads, starter packs, firmware check, live dashboard, process details, GitHub repos as sources, autoload groups</td></tr>
+<tr><td width="50"><img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/playstation.png" width="32px"></td>
+  <td width="260"><a href="https://github.com/corgan2222/PS5-Repository-List">PS5 Repository List</a></td><td>Hourly updated list of PS5 homebrew repositories and payload catalogs for Payload Manager, with ports, GitHub stars and firmware ranges (<a href="https://corgan2222.github.io/PS5-Repository-List/">website</a>)</td></tr>
 </table>
 
 ### <img src="https://avatars.githubusercontent.com/u/30772201?s=48&v=4" width="30px"> My Home Assistant Addons

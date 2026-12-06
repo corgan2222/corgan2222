@@ -249,11 +249,11 @@ I’m an IoT Project Engineer, Developer, IT professional, Photographer and Film
 ## Latest activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#34](https://github.com/corgan2222/ps5-payload-manager/pull/34) in [corgan2222/ps5-payload-manager](https://github.com/corgan2222/ps5-payload-manager)
-2. ℹ️ Labeled PR [#34](https://github.com/corgan2222/ps5-payload-manager/pull/34) in [corgan2222/ps5-payload-manager](https://github.com/corgan2222/ps5-payload-manager)
-3. 💪 Opened PR [#34](https://github.com/corgan2222/ps5-payload-manager/pull/34) in [corgan2222/ps5-payload-manager](https://github.com/corgan2222/ps5-payload-manager)
-4. 🎉 Merged PR [#33](https://github.com/corgan2222/ps5-payload-manager/pull/33) in [corgan2222/ps5-payload-manager](https://github.com/corgan2222/ps5-payload-manager)
-5. ℹ️ Labeled PR [#33](https://github.com/corgan2222/ps5-payload-manager/pull/33) in [corgan2222/ps5-payload-manager](https://github.com/corgan2222/ps5-payload-manager)
+1. 🗣 Commented on [#18](https://github.com/devchmod/TITAN-CORE/issues/18#issuecomment-7445970637) in [devchmod/TITAN-CORE](https://github.com/devchmod/TITAN-CORE)
+2. 🗣 Commented on [#21](https://github.com/devchmod/TITAN-CORE/issues/21#issuecomment-7445959745) in [devchmod/TITAN-CORE](https://github.com/devchmod/TITAN-CORE)
+3. 🎉 Merged PR [#34](https://github.com/corgan2222/ps5-payload-manager/pull/34) in [corgan2222/ps5-payload-manager](https://github.com/corgan2222/ps5-payload-manager)
+4. ℹ️ Labeled PR [#34](https://github.com/corgan2222/ps5-payload-manager/pull/34) in [corgan2222/ps5-payload-manager](https://github.com/corgan2222/ps5-payload-manager)
+5. 💪 Opened PR [#34](https://github.com/corgan2222/ps5-payload-manager/pull/34) in [corgan2222/ps5-payload-manager](https://github.com/corgan2222/ps5-payload-manager)
 <!--END_SECTION:activity-->
 
 <!--

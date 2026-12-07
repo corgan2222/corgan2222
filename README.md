@@ -72,10 +72,6 @@ I’m an IoT Project Engineer, Developer, IT professional, Photographer and Film
   <td width="260"><a href="https://github.com/corgan2222/PS5-Repository-List">PS5 Repository List</a></td><td>Hourly updated list of PS5 homebrew repositories and payload catalogs for Payload Manager, with ports, GitHub stars and firmware ranges (<a href="https://corgan2222.github.io/PS5-Repository-List/">website</a>)</td></tr>
 <tr><td width="50"><img src="https://raw.githubusercontent.com/corgan2222/ps-export-bridge/master/docs/logo.png" width="32px"></td>
   <td width="260"><a href="https://github.com/corgan2222/ps-export-bridge">PS Export Bridge</a></td><td>PS5 payload that sends live values, games, trophies and captures to Home Assistant (MQTT or integration) and Prometheus, with a web page in 19 languages (<a href="https://corgan2222.github.io/ps-export-bridge/demo/">demo</a>)</td></tr>
-<tr><td width="50"><img src="https://raw.githubusercontent.com/corgan2222/ha-ps-export-bridge/main/docs/logo.png" width="32px"></td>
-  <td width="260"><a href="https://github.com/corgan2222/ha-ps-export-bridge">PS Export Bridge for Home Assistant</a></td><td>Home Assistant integration for PS Export Bridge: finds and pairs the PS5 by itself, screenshots and videos in the media browser, a media player that wakes the console, PlayStation Network relay, blueprints</td></tr>
-<tr><td width="50"><img src="https://raw.githubusercontent.com/corgan2222/lovelace-ps-export-bridge-card/main/docs/logo.png" width="32px"></td>
-  <td width="260"><a href="https://github.com/corgan2222/lovelace-ps-export-bridge-card">PS Export Bridge cards</a></td><td>Lovelace cards for a PS5: now playing, live values, temperatures, storage, games table and trophies</td></tr>
 </table>
 
 ### <img src="https://avatars.githubusercontent.com/u/30772201?s=48&v=4" width="30px"> My Home Assistant Addons
@@ -95,13 +91,14 @@ I’m an IoT Project Engineer, Developer, IT professional, Photographer and Film
     <tr><td width="50"><img src="https://raw.githubusercontent.com/corgan2222/ha-clawdmeter/refs/heads/main/custom_components/clawdmeter/brand/icon.png" width="30px"></td><td width="260"><a href="https://github.com/corgan2222/ha-clawdmeter">Clawdmeter</a></td><td>Claude Usage for Home Assistant</td></tr>
   <tr><td width="50"><img src="https://raw.githubusercontent.com/corgan2222/milesight_gateway/main/custom_components/milesight_gateway/brand/icon.png" width="30px"></td><td width="260"><a href="https://github.com/corgan2222/milesight_gateway">Milesight LoRa Gateway</a></td><td>Custom Home Assistant integration for Milesight LoRaWAN gateways and sensors</td></tr>
 <tr><td width="50"><img src="https://raw.githubusercontent.com/corgan2222/better_presence2/main/custom_components/better_presence/brand/icon.png" width="30px"></td><td width="260"><a href="https://github.com/corgan2222/better_presence2">Better Presence 2</a></td><td>Improved person/device presence detection integration for Home Assistant</td></tr>
+<tr><td width="50"><img src="https://raw.githubusercontent.com/corgan2222/ha-ps-export-bridge/main/custom_components/ps_export_bridge/brand/icon.png" width="30px"></td><td width="260"><a href="https://github.com/corgan2222/ha-ps-export-bridge">PS Export Bridge for Home Assistant</a></td><td>Home Assistant integration for PS Export Bridge: finds and pairs the PS5 by itself, screenshots and videos in the media browser, a media player that wakes the console, PlayStation Network relay, blueprints</td></tr>
 </table>
 
 ### <img src="https://avatars.githubusercontent.com/u/30772201?s=48&v=4" width="30px"> Home Assistant Loveace Cards
 
 <table width="100%">
     <tr><td width="50"><img src="https://raw.githubusercontent.com/corgan2222/ha-clawdmeter/refs/heads/main/custom_components/clawdmeter/brand/icon.png" width="30px"></td><td width="260"><a href="https://github.com/corgan2222/lovelace-clawdmeter">Clawdmeter</a></td><td>An animated Lovelace card for the Clawdmeter integration.</td></tr>
-
+<tr><td width="50"><img src="https://raw.githubusercontent.com/corgan2222/lovelace-ps-export-bridge-card/main/docs/logo.png" width="30px"></td><td width="260"><a href="https://github.com/corgan2222/lovelace-ps-export-bridge-card">PS Export Bridge cards</a></td><td>Lovelace cards for a PS5: now playing, live values, temperatures, storage, games table and trophies</td></tr>
 </table>
 
 

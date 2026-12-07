@@ -70,6 +70,12 @@ I’m an IoT Project Engineer, Developer, IT professional, Photographer and Film
   <td width="260"><a href="https://github.com/corgan2222/ps5-payload-manager">Payload Manager NG</a></td><td>Fork of PLK's PS5 Payload Manager: built-in catalog of ~240 payloads, starter packs, firmware check, live dashboard, process details, GitHub repos as sources, autoload groups</td></tr>
 <tr><td width="50"><img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/playstation.png" width="32px"></td>
   <td width="260"><a href="https://github.com/corgan2222/PS5-Repository-List">PS5 Repository List</a></td><td>Hourly updated list of PS5 homebrew repositories and payload catalogs for Payload Manager, with ports, GitHub stars and firmware ranges (<a href="https://corgan2222.github.io/PS5-Repository-List/">website</a>)</td></tr>
+<tr><td width="50"><img src="https://raw.githubusercontent.com/corgan2222/ps-export-bridge/master/docs/logo.png" width="32px"></td>
+  <td width="260"><a href="https://github.com/corgan2222/ps-export-bridge">PS Export Bridge</a></td><td>PS5 payload that sends live values, games, trophies and captures to Home Assistant (MQTT or integration) and Prometheus, with a web page in 19 languages (<a href="https://corgan2222.github.io/ps-export-bridge/demo/">demo</a>)</td></tr>
+<tr><td width="50"><img src="https://raw.githubusercontent.com/corgan2222/ha-ps-export-bridge/main/docs/logo.png" width="32px"></td>
+  <td width="260"><a href="https://github.com/corgan2222/ha-ps-export-bridge">PS Export Bridge for Home Assistant</a></td><td>Home Assistant integration for PS Export Bridge: finds and pairs the PS5 by itself, screenshots and videos in the media browser, a media player that wakes the console, PlayStation Network relay, blueprints</td></tr>
+<tr><td width="50"><img src="https://raw.githubusercontent.com/corgan2222/lovelace-ps-export-bridge-card/main/docs/logo.png" width="32px"></td>
+  <td width="260"><a href="https://github.com/corgan2222/lovelace-ps-export-bridge-card">PS Export Bridge cards</a></td><td>Lovelace cards for a PS5: now playing, live values, temperatures, storage, games table and trophies</td></tr>
 </table>
 
 ### <img src="https://avatars.githubusercontent.com/u/30772201?s=48&v=4" width="30px"> My Home Assistant Addons

@@ -252,11 +252,11 @@ I’m an IoT Project Engineer, Developer, IT professional, Photographer and Film
 ## Latest activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#5](https://github.com/corgan2222/ha-ps-export-bridge/pull/5) in [corgan2222/ha-ps-export-bridge](https://github.com/corgan2222/ha-ps-export-bridge)
-2. 💪 Opened PR [#5](https://github.com/corgan2222/ha-ps-export-bridge/pull/5) in [corgan2222/ha-ps-export-bridge](https://github.com/corgan2222/ha-ps-export-bridge)
-3. 🗣 Commented on [#4](https://github.com/corgan2222/ps-export-bridge/pull/4#issuecomment-7467844496) in [corgan2222/ps-export-bridge](https://github.com/corgan2222/ps-export-bridge)
-4. 🗣 Commented on [#3](https://github.com/corgan2222/ps-export-bridge/pull/3#issuecomment-7467844216) in [corgan2222/ps-export-bridge](https://github.com/corgan2222/ps-export-bridge)
-5. 🗣 Commented on [#2](https://github.com/corgan2222/ps-export-bridge/pull/2#issuecomment-7467843800) in [corgan2222/ps-export-bridge](https://github.com/corgan2222/ps-export-bridge)
+1. 🎉 Merged PR [#19](https://github.com/corgan2222/PS5-Repository-List/pull/19) in [corgan2222/PS5-Repository-List](https://github.com/corgan2222/PS5-Repository-List)
+2. 💪 Opened PR [#19](https://github.com/corgan2222/PS5-Repository-List/pull/19) in [corgan2222/PS5-Repository-List](https://github.com/corgan2222/PS5-Repository-List)
+3. 🎉 Merged PR [#8](https://github.com/corgan2222/ps-export-bridge/pull/8) in [corgan2222/ps-export-bridge](https://github.com/corgan2222/ps-export-bridge)
+4. 💪 Opened PR [#8](https://github.com/corgan2222/ps-export-bridge/pull/8) in [corgan2222/ps-export-bridge](https://github.com/corgan2222/ps-export-bridge)
+5. 🎉 Merged PR [#12](https://github.com/corgan2222/lovelace-ps-export-bridge-card/pull/12) in [corgan2222/lovelace-ps-export-bridge-card](https://github.com/corgan2222/lovelace-ps-export-bridge-card)
 <!--END_SECTION:activity-->
 
 <!--

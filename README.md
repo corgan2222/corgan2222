@@ -252,11 +252,11 @@ I’m an IoT Project Engineer, Developer, IT professional, Photographer and Film
 ## Latest activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#19](https://github.com/corgan2222/PS5-Repository-List/pull/19) in [corgan2222/PS5-Repository-List](https://github.com/corgan2222/PS5-Repository-List)
-2. 💪 Opened PR [#19](https://github.com/corgan2222/PS5-Repository-List/pull/19) in [corgan2222/PS5-Repository-List](https://github.com/corgan2222/PS5-Repository-List)
-3. 🎉 Merged PR [#8](https://github.com/corgan2222/ps-export-bridge/pull/8) in [corgan2222/ps-export-bridge](https://github.com/corgan2222/ps-export-bridge)
-4. 💪 Opened PR [#8](https://github.com/corgan2222/ps-export-bridge/pull/8) in [corgan2222/ps-export-bridge](https://github.com/corgan2222/ps-export-bridge)
-5. 🎉 Merged PR [#12](https://github.com/corgan2222/lovelace-ps-export-bridge-card/pull/12) in [corgan2222/lovelace-ps-export-bridge-card](https://github.com/corgan2222/lovelace-ps-export-bridge-card)
+1. 🎉 Merged PR [#38](https://github.com/corgan2222/ps5-payload-manager/pull/38) in [corgan2222/ps5-payload-manager](https://github.com/corgan2222/ps5-payload-manager)
+2. 💪 Opened PR [#38](https://github.com/corgan2222/ps5-payload-manager/pull/38) in [corgan2222/ps5-payload-manager](https://github.com/corgan2222/ps5-payload-manager)
+3. 🎉 Merged PR [#37](https://github.com/corgan2222/ps5-payload-manager/pull/37) in [corgan2222/ps5-payload-manager](https://github.com/corgan2222/ps5-payload-manager)
+4. 💪 Opened PR [#37](https://github.com/corgan2222/ps5-payload-manager/pull/37) in [corgan2222/ps5-payload-manager](https://github.com/corgan2222/ps5-payload-manager)
+5. 🎉 Merged PR [#36](https://github.com/corgan2222/ps5-payload-manager/pull/36) in [corgan2222/ps5-payload-manager](https://github.com/corgan2222/ps5-payload-manager)
 <!--END_SECTION:activity-->
 
 <!--

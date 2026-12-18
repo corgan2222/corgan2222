@@ -254,11 +254,11 @@ I’m an IoT Project Engineer, Developer, IT professional, Photographer and Film
 ## Latest activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#49](https://github.com/corgan2222/ha-better-presence2/pull/49) in [corgan2222/ha-better-presence2](https://github.com/corgan2222/ha-better-presence2)
-2. 💪 Opened PR [#48](https://github.com/corgan2222/ha-better-presence2/pull/48) in [corgan2222/ha-better-presence2](https://github.com/corgan2222/ha-better-presence2)
-3. 🎉 Merged PR [#2](https://github.com/corgan2222/hass-reolink-thumbs/pull/2) in [corgan2222/hass-reolink-thumbs](https://github.com/corgan2222/hass-reolink-thumbs)
-4. 💪 Opened PR [#2](https://github.com/corgan2222/hass-reolink-thumbs/pull/2) in [corgan2222/hass-reolink-thumbs](https://github.com/corgan2222/hass-reolink-thumbs)
-5. ❌ Closed PR [#1](https://github.com/corgan2222/hass-reolink-thumbs/pull/1) in [corgan2222/hass-reolink-thumbs](https://github.com/corgan2222/hass-reolink-thumbs)
+1. 🗣 Commented on [#4](https://github.com/corgan2222/PS5-Free-Radio-FM/issues/4#issuecomment-7834266536) in [corgan2222/PS5-Free-Radio-FM](https://github.com/corgan2222/PS5-Free-Radio-FM)
+2. 🚀 Published release [PS5 Free Radio FM v0.84 (test version)](https://github.com/corgan2222/PS5-Free-Radio-FM/releases/tag/v0.84) in [corgan2222/PS5-Free-Radio-FM](https://github.com/corgan2222/PS5-Free-Radio-FM)
+3. 🎉 Merged PR [#34](https://github.com/corgan2222/PS5-Repository-List/pull/34) in [corgan2222/PS5-Repository-List](https://github.com/corgan2222/PS5-Repository-List)
+4. 💪 Opened PR [#34](https://github.com/corgan2222/PS5-Repository-List/pull/34) in [corgan2222/PS5-Repository-List](https://github.com/corgan2222/PS5-Repository-List)
+5. 🚀 Published release [PS5 Free Radio FM v0.84 (test version)](https://github.com/corgan2222/PS5-Free-Radio-FM/releases/tag/v0.84) in [corgan2222/PS5-Free-Radio-FM](https://github.com/corgan2222/PS5-Free-Radio-FM)
 <!--END_SECTION:activity-->
 
 <!--

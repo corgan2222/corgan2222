@@ -254,11 +254,11 @@ I’m an IoT Project Engineer, Developer, IT professional, Photographer and Film
 ## Latest activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#54](https://github.com/corgan2222/ps5-payload-manager/pull/54) in [corgan2222/ps5-payload-manager](https://github.com/corgan2222/ps5-payload-manager)
-2. 💪 Opened PR [#54](https://github.com/corgan2222/ps5-payload-manager/pull/54) in [corgan2222/ps5-payload-manager](https://github.com/corgan2222/ps5-payload-manager)
-3. 🎉 Merged PR [#53](https://github.com/corgan2222/ps5-payload-manager/pull/53) in [corgan2222/ps5-payload-manager](https://github.com/corgan2222/ps5-payload-manager)
-4. 💪 Opened PR [#53](https://github.com/corgan2222/ps5-payload-manager/pull/53) in [corgan2222/ps5-payload-manager](https://github.com/corgan2222/ps5-payload-manager)
-5. 🎉 Merged PR [#32](https://github.com/corgan2222/PS5-Repository-List/pull/32) in [corgan2222/PS5-Repository-List](https://github.com/corgan2222/PS5-Repository-List)
+1. 💪 Opened PR [#49](https://github.com/corgan2222/ha-better-presence2/pull/49) in [corgan2222/ha-better-presence2](https://github.com/corgan2222/ha-better-presence2)
+2. 💪 Opened PR [#48](https://github.com/corgan2222/ha-better-presence2/pull/48) in [corgan2222/ha-better-presence2](https://github.com/corgan2222/ha-better-presence2)
+3. 🎉 Merged PR [#2](https://github.com/corgan2222/hass-reolink-thumbs/pull/2) in [corgan2222/hass-reolink-thumbs](https://github.com/corgan2222/hass-reolink-thumbs)
+4. 💪 Opened PR [#2](https://github.com/corgan2222/hass-reolink-thumbs/pull/2) in [corgan2222/hass-reolink-thumbs](https://github.com/corgan2222/hass-reolink-thumbs)
+5. ❌ Closed PR [#1](https://github.com/corgan2222/hass-reolink-thumbs/pull/1) in [corgan2222/hass-reolink-thumbs](https://github.com/corgan2222/hass-reolink-thumbs)
 <!--END_SECTION:activity-->
 
 <!--

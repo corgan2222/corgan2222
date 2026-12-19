@@ -254,11 +254,11 @@ I’m an IoT Project Engineer, Developer, IT professional, Photographer and Film
 ## Latest activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#4](https://github.com/corgan2222/PS5-Free-Radio-FM/issues/4#issuecomment-7841964075) in [corgan2222/PS5-Free-Radio-FM](https://github.com/corgan2222/PS5-Free-Radio-FM)
-2. 🚀 Published release [PS5 Free Radio FM v0.85 (test version)](https://github.com/corgan2222/PS5-Free-Radio-FM/releases/tag/v0.85) in [corgan2222/PS5-Free-Radio-FM](https://github.com/corgan2222/PS5-Free-Radio-FM)
-3. 🎉 Merged PR [#6](https://github.com/corgan2222/PS5-Free-Radio-FM/pull/6) in [corgan2222/PS5-Free-Radio-FM](https://github.com/corgan2222/PS5-Free-Radio-FM)
-4. 🔓 Reopened issue [#4](https://github.com/corgan2222/PS5-Free-Radio-FM/issues/4) in [corgan2222/PS5-Free-Radio-FM](https://github.com/corgan2222/PS5-Free-Radio-FM)
-5. 🔒 Closed issue [#4](https://github.com/corgan2222/PS5-Free-Radio-FM/issues/4) in [corgan2222/PS5-Free-Radio-FM](https://github.com/corgan2222/PS5-Free-Radio-FM)
+1. 💪 Opened PR [#3](https://github.com/corgan2222/Leonida-Map-Tracker/pull/3) in [corgan2222/Leonida-Map-Tracker](https://github.com/corgan2222/Leonida-Map-Tracker)
+2. 💪 Opened PR [#2](https://github.com/corgan2222/Leonida-Map-Tracker/pull/2) in [corgan2222/Leonida-Map-Tracker](https://github.com/corgan2222/Leonida-Map-Tracker)
+3. 💪 Opened PR [#1](https://github.com/corgan2222/Leonida-Map-Tracker/pull/1) in [corgan2222/Leonida-Map-Tracker](https://github.com/corgan2222/Leonida-Map-Tracker)
+4. 💪 Opened PR [#1](https://github.com/corgan2222/completionistVI/pull/1) in [corgan2222/completionistVI](https://github.com/corgan2222/completionistVI)
+5. ❗ Opened issue [#1](https://github.com/jonathansigg/german-touch/issues/1) in [jonathansigg/german-touch](https://github.com/jonathansigg/german-touch)
 <!--END_SECTION:activity-->
 
 <!--

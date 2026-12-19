@@ -254,11 +254,11 @@ I’m an IoT Project Engineer, Developer, IT professional, Photographer and Film
 ## Latest activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#3](https://github.com/corgan2222/Leonida-Map-Tracker/pull/3) in [corgan2222/Leonida-Map-Tracker](https://github.com/corgan2222/Leonida-Map-Tracker)
-2. 💪 Opened PR [#2](https://github.com/corgan2222/Leonida-Map-Tracker/pull/2) in [corgan2222/Leonida-Map-Tracker](https://github.com/corgan2222/Leonida-Map-Tracker)
-3. 💪 Opened PR [#1](https://github.com/corgan2222/Leonida-Map-Tracker/pull/1) in [corgan2222/Leonida-Map-Tracker](https://github.com/corgan2222/Leonida-Map-Tracker)
-4. 💪 Opened PR [#1](https://github.com/corgan2222/completionistVI/pull/1) in [corgan2222/completionistVI](https://github.com/corgan2222/completionistVI)
-5. ❗ Opened issue [#1](https://github.com/jonathansigg/german-touch/issues/1) in [jonathansigg/german-touch](https://github.com/jonathansigg/german-touch)
+1. 🎉 Merged PR [#1](https://github.com/corgan2222/Palm/pull/1) in [corgan2222/Palm](https://github.com/corgan2222/Palm)
+2. 💪 Opened PR [#1](https://github.com/signup098ezxs/Palm/pull/1) in [signup098ezxs/Palm](https://github.com/signup098ezxs/Palm)
+3. 💪 Opened PR [#1](https://github.com/corgan2222/Palm/pull/1) in [corgan2222/Palm](https://github.com/corgan2222/Palm)
+4. 💪 Opened PR [#2](https://github.com/bigFloofster/completionistVI/pull/2) in [bigFloofster/completionistVI](https://github.com/bigFloofster/completionistVI)
+5. 🎉 Merged PR [#2](https://github.com/corgan2222/completionistVI/pull/2) in [corgan2222/completionistVI](https://github.com/corgan2222/completionistVI)
 <!--END_SECTION:activity-->
 
 <!--

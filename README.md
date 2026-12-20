@@ -254,11 +254,11 @@ I’m an IoT Project Engineer, Developer, IT professional, Photographer and Film
 ## Latest activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#3](https://github.com/corgan2222/Palm/pull/3) in [corgan2222/Palm](https://github.com/corgan2222/Palm)
-2. 💪 Opened PR [#2](https://github.com/corgan2222/Palm/pull/2) in [corgan2222/Palm](https://github.com/corgan2222/Palm)
-3. 🎉 Merged PR [#14](https://github.com/dimouch-design/Leonida-Map-Tracker/pull/14) in [dimouch-design/Leonida-Map-Tracker](https://github.com/dimouch-design/Leonida-Map-Tracker)
-4. 🗣 Commented on [#2](https://github.com/bigFloofster/completionistVI/pull/2#issuecomment-7870180990) in [bigFloofster/completionistVI](https://github.com/bigFloofster/completionistVI)
-5. 🎉 Merged PR [#1](https://github.com/corgan2222/Palm/pull/1) in [corgan2222/Palm](https://github.com/corgan2222/Palm)
+1. 🚀 Published release [PS5 Free Radio FM v0.86 (test version)](https://github.com/corgan2222/PS5-Free-Radio-FM/releases/tag/v0.86) in [corgan2222/PS5-Free-Radio-FM](https://github.com/corgan2222/PS5-Free-Radio-FM)
+2. 🎉 Merged PR [#7](https://github.com/corgan2222/PS5-Free-Radio-FM/pull/7) in [corgan2222/PS5-Free-Radio-FM](https://github.com/corgan2222/PS5-Free-Radio-FM)
+3. 💪 Opened PR [#7](https://github.com/corgan2222/PS5-Free-Radio-FM/pull/7) in [corgan2222/PS5-Free-Radio-FM](https://github.com/corgan2222/PS5-Free-Radio-FM)
+4. 🗣 Commented on [#4](https://github.com/corgan2222/PS5-Free-Radio-FM/issues/4#issuecomment-7877871703) in [corgan2222/PS5-Free-Radio-FM](https://github.com/corgan2222/PS5-Free-Radio-FM)
+5. 💪 Opened PR [#3](https://github.com/corgan2222/Palm/pull/3) in [corgan2222/Palm](https://github.com/corgan2222/Palm)
 <!--END_SECTION:activity-->
 
 <!--

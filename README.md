@@ -24,6 +24,19 @@ I’m an IoT Project Engineer, Developer, IT professional, Photographer and Film
 
 ## <img src="https://raw.githubusercontent.com/corgan2222/Dashboard/refs/heads/master/assets/logo_inv.png" width="30px"> My projects
 
+### <img src="https://raw.githubusercontent.com/corgan2222/Palm/main/src-tauri/icons/128x128.png" width="30px"> GTA VI Mods
+<table width="100%">
+<tr><td width="50"><img src="https://raw.githubusercontent.com/corgan2222/Palm/main/src-tauri/icons/128x128.png" width="32px"></td>
+  <td width="260"><a href="https://github.com/corgan2222/Palm/pulls">Palm</a></td>
+  <td>Mod manager for GTA VI on the PC, by signup098ezxs. I contribute features and fixes: key bindings, mod settings as a form, new views in Discover, a Stream Deck connection. Written in Rust and TypeScript</td></tr>
+<tr><td width="50"><img src="https://raw.githubusercontent.com/corgan2222/pc-free-radio-fm/main/assets/icon.png" width="32px"></td>
+  <td width="260"><a href="https://github.com/corgan2222/pc-free-radio-fm">Free Radio FM for PC</a></td>
+  <td>Your own music on the radio in the game: SoundCloud, internet radio, MP3, NAS, Jellyfin and DLNA, with a menu on the phone in the game and a web page (<a href="https://corgan2222.github.io/pc-free-radio-fm/">demo</a>)</td></tr>
+<tr><td width="50"><img src="https://raw.githubusercontent.com/corgan2222/vice-lights/main/app/icon.ico" width="32px"></td>
+  <td width="260"><a href="https://github.com/corgan2222/vice-lights">Vice Lights</a></td>
+  <td>In-game events to RGB and smart home: police lights, ambilight, music and more on Corsair, OpenRGB, DualSense, Philips Hue and Home Assistant. Written in Rust (<a href="https://corgan2222.github.io/vice-lights/">demo</a>)</td></tr>
+</table>
+
 ### <img src="https://raw.githubusercontent.com/corgan2222/StreamProx/main/images/streamprox-app-icon-288.png" width="30px"> Proxmox Streamdeck App
 <table width="100%">
 <tr><td width="50"><img src="https://raw.githubusercontent.com/corgan2222/StreamProx/main/images/streamprox-app-icon-288.png" width="32px"></td>

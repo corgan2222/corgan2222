@@ -24,7 +24,19 @@ I’m an IoT Project Engineer, Developer, IT professional, Photographer and Film
 
 ## <img src="https://raw.githubusercontent.com/corgan2222/Dashboard/refs/heads/master/assets/logo_inv.png" width="30px"> My projects
 
-### <img src="https://raw.githubusercontent.com/corgan2222/Palm/main/src-tauri/icons/128x128.png" width="30px"> GTA VI Mods
+### <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/playstation.png" width="30px"> GTA VI Mods - PS5 Homebrew
+<table width="100%">
+<tr><td width="50"><img src="https://raw.githubusercontent.com/corgan2222/PS5-Repository-List/main/assets/payload-manager-ng.png" width="32px"></td>
+  <td width="260"><a href="https://github.com/corgan2222/ps5-payload-manager">Payload Manager NG</a></td><td>Fork of PLK's PS5 Payload Manager: built-in catalog of ~240 payloads, starter packs, firmware check, live dashboard, process details, GitHub repos as sources, autoload groups</td></tr>
+<tr><td width="50"><img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/playstation.png" width="32px"></td>
+  <td width="260"><a href="https://github.com/corgan2222/PS5-Repository-List">PS5 Repository List</a></td><td>Hourly updated list of PS5 homebrew repositories and payload catalogs for Payload Manager, with ports, GitHub stars and firmware ranges (<a href="https://corgan2222.github.io/PS5-Repository-List/">website</a>)</td></tr>
+<tr><td width="50"><img src="https://raw.githubusercontent.com/corgan2222/ps-export-bridge/master/docs/logo.png" width="32px"></td>
+  <td width="260"><a href="https://github.com/corgan2222/ps-export-bridge">PS Export Bridge</a></td><td>PS5 payload that sends live values, games, trophies and captures to Home Assistant (MQTT or integration) and Prometheus, with a web page in 19 languages (<a href="https://corgan2222.github.io/ps-export-bridge/demo/">demo</a>)</td></tr>
+<tr><td width="50"><img src="https://raw.githubusercontent.com/corgan2222/PS5-Repository-List/main/assets/free-radio-fm.png" width="32px"></td>
+  <td width="260"><a href="https://github.com/corgan2222/PS5-Free-Radio-FM">PS5 GTA VI Free Radio FM</a></td><td>Your own music on the radio of GTA VI on a jailbroken PS5: SoundCloud, internet radio, MP3, NAS, Jellyfin and DLNA as a station of its own, with an in-game menu and a web page in 20 languages (<a href="https://corgan2222.github.io/PS5-Free-Radio-FM/">demo</a>)</td></tr>
+</table>
+
+### <img src="https://raw.githubusercontent.com/corgan2222/Palm/main/src-tauri/icons/128x128.png" width="30px"> GTA VI Mods - PC
 <table width="100%">
 <tr><td width="50"><img src="https://raw.githubusercontent.com/corgan2222/Palm/main/src-tauri/icons/128x128.png" width="32px"></td>
   <td width="260"><a href="https://github.com/corgan2222/Palm/pulls">Palm</a></td>
@@ -75,18 +87,6 @@ I’m an IoT Project Engineer, Developer, IT professional, Photographer and Film
 <table width="100%">
 <tr><td width="50"><img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/frigate-light.png" width="32px"></td>
   <td width="260"><a href="https://gist.github.com/corgan2222/3206369f8741512ec93fdee74f1a6330">Frigate 0.18.0-beta3</a></td><td>Install Frigate 0.18.0-beta3 via community-scripts (ProxmoxVE)</td></tr>
-</table>
-
-### <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/playstation.png" width="30px"> PS5 Homebrew
-<table width="100%">
-<tr><td width="50"><img src="https://raw.githubusercontent.com/corgan2222/PS5-Repository-List/main/assets/payload-manager-ng.png" width="32px"></td>
-  <td width="260"><a href="https://github.com/corgan2222/ps5-payload-manager">Payload Manager NG</a></td><td>Fork of PLK's PS5 Payload Manager: built-in catalog of ~240 payloads, starter packs, firmware check, live dashboard, process details, GitHub repos as sources, autoload groups</td></tr>
-<tr><td width="50"><img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/playstation.png" width="32px"></td>
-  <td width="260"><a href="https://github.com/corgan2222/PS5-Repository-List">PS5 Repository List</a></td><td>Hourly updated list of PS5 homebrew repositories and payload catalogs for Payload Manager, with ports, GitHub stars and firmware ranges (<a href="https://corgan2222.github.io/PS5-Repository-List/">website</a>)</td></tr>
-<tr><td width="50"><img src="https://raw.githubusercontent.com/corgan2222/ps-export-bridge/master/docs/logo.png" width="32px"></td>
-  <td width="260"><a href="https://github.com/corgan2222/ps-export-bridge">PS Export Bridge</a></td><td>PS5 payload that sends live values, games, trophies and captures to Home Assistant (MQTT or integration) and Prometheus, with a web page in 19 languages (<a href="https://corgan2222.github.io/ps-export-bridge/demo/">demo</a>)</td></tr>
-<tr><td width="50"><img src="https://raw.githubusercontent.com/corgan2222/PS5-Repository-List/main/assets/free-radio-fm.png" width="32px"></td>
-  <td width="260"><a href="https://github.com/corgan2222/PS5-Free-Radio-FM">PS5 GTA VI Free Radio FM</a></td><td>Your own music on the radio of GTA VI on a jailbroken PS5: SoundCloud, internet radio, MP3, NAS, Jellyfin and DLNA as a station of its own, with an in-game menu and a web page in 20 languages (<a href="https://corgan2222.github.io/PS5-Free-Radio-FM/">demo</a>)</td></tr>
 </table>
 
 ### <img src="https://avatars.githubusercontent.com/u/30772201?s=48&v=4" width="30px"> My Home Assistant Addons

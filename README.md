@@ -267,11 +267,11 @@ I’m an IoT Project Engineer, Developer, IT professional, Photographer and Film
 ## Latest activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#33](https://github.com/signup098ezxs/Palm/pull/33) in [signup098ezxs/Palm](https://github.com/signup098ezxs/Palm)
-2. 💪 Opened PR [#32](https://github.com/signup098ezxs/Palm/pull/32) in [signup098ezxs/Palm](https://github.com/signup098ezxs/Palm)
-3. 💪 Opened PR [#31](https://github.com/signup098ezxs/Palm/pull/31) in [signup098ezxs/Palm](https://github.com/signup098ezxs/Palm)
-4. 🚀 Published release [Free Radio FM for PC v0.87](https://github.com/corgan2222/pc-free-radio-fm/releases/tag/v0.87) in [corgan2222/pc-free-radio-fm](https://github.com/corgan2222/pc-free-radio-fm)
-5. 🎉 Merged PR [#30](https://github.com/signup098ezxs/Palm/pull/30) in [signup098ezxs/Palm](https://github.com/signup098ezxs/Palm)
+1. 🚀 Published release [v0.2.0](https://github.com/corgan2222/ha-local-pws/releases/tag/v0.2.0) in [corgan2222/ha-local-pws](https://github.com/corgan2222/ha-local-pws)
+2. 🎉 Merged PR [#1](https://github.com/corgan2222/ha-local-pws/pull/1) in [corgan2222/ha-local-pws](https://github.com/corgan2222/ha-local-pws)
+3. 💪 Opened PR [#1](https://github.com/corgan2222/ha-local-pws/pull/1) in [corgan2222/ha-local-pws](https://github.com/corgan2222/ha-local-pws)
+4. 💪 Opened PR [#33](https://github.com/signup098ezxs/Palm/pull/33) in [signup098ezxs/Palm](https://github.com/signup098ezxs/Palm)
+5. 💪 Opened PR [#32](https://github.com/signup098ezxs/Palm/pull/32) in [signup098ezxs/Palm](https://github.com/signup098ezxs/Palm)
 <!--END_SECTION:activity-->
 
 <!--
